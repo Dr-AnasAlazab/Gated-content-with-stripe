@@ -10,7 +10,7 @@ export const createCheckoutSession = action({
     const identity = await ctx.auth.getUserIdentity();
 
     if (!identity) {
-      throw new ConvexError("Unauthorized");
+      throw new ConvexError("sthorized");
     }
 
     const user = await ctx.runQuery(api.users.getUserByClerkId, {

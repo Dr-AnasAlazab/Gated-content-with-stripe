@@ -66,6 +66,8 @@ const ProPage = () => {
         "There was na error initiating your purchase.please try again."
       );
       console.log(error);
+    } finally {
+      setLoadingPlan("");
     }
   };
 
